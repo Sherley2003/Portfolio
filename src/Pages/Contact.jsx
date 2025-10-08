@@ -40,7 +40,7 @@ const Contact = () => {
           {/* Email */}
           <motion.a
             whileHover={{ scale: 1.05 }}
-            href="mailto:youremail@example.com"
+            href="mailto:sherleyrs148.com"
             className="flex items-center justify-center gap-3 bg-indigo-500 hover:bg-indigo-600 text-white font-semibold px-6 py-3 rounded-full transition duration-300 shadow-lg"
           >
             <FaEnvelope /> Email Me
@@ -49,7 +49,7 @@ const Contact = () => {
           {/* Phone */}
           <motion.a
             whileHover={{ scale: 1.05 }}
-            href="tel:+1234567890"
+            href="tel:+91 9487861793"
             className="flex items-center justify-center gap-3 bg-gray-700 hover:bg-gray-600 text-white font-semibold px-6 py-3 rounded-full transition duration-300 shadow-lg"
           >
             <FaPhone /> Call Me
