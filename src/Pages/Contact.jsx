@@ -40,7 +40,7 @@ const Contact = () => {
           {/* Email */}
           <motion.a
             whileHover={{ scale: 1.05 }}
-            href="mailto:sherleyrs148.com"
+            href="mailto:sherleyrs148.com" //mail id
             className="flex items-center justify-center gap-3 bg-indigo-500 hover:bg-indigo-600 text-white font-semibold px-6 py-3 rounded-full transition duration-300 shadow-lg"
           >
             <FaEnvelope /> Email Me
