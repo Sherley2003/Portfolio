@@ -64,12 +64,16 @@ const About = () => {
             mind.
           </p>
 
-          <motion.button
-            whileHover={{ scale: 1.05 }}
-            className="mt-4 px-6 py-2 bg-indigo-500 text-white rounded-full shadow-md hover:bg-indigo-600 transition duration-300"
-          >
-            View My Work
-          </motion.button>
+          <motion.a
+  whileHover={{ scale: 1.05 }}
+  href="\src\assets\Sherley R S (2).pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="mt-4 inline-block px-6 py-2 bg-indigo-500 text-white rounded-full shadow-md hover:bg-indigo-600 transition duration-300"
+>
+  View Resume
+</motion.a>
+
         </motion.div>
       </div>
     </section>

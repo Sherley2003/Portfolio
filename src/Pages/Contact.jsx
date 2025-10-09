@@ -40,7 +40,7 @@ const Contact = () => {
           {/* Email */}
           <motion.a
             whileHover={{ scale: 1.05 }}
-            href="mailto:sherleyrs148.com" //mail id
+  href="mailto:sherleyrs148@gmail.com"
             className="flex items-center justify-center gap-3 bg-indigo-500 hover:bg-indigo-600 text-white font-semibold px-6 py-3 rounded-full transition duration-300 shadow-lg"
           >
             <FaEnvelope /> Email Me
@@ -49,7 +49,7 @@ const Contact = () => {
           {/* Phone */}
           <motion.a
             whileHover={{ scale: 1.05 }}
-            href="tel:+91 9487861793"
+  href="tel:+919487861793"
             className="flex items-center justify-center gap-3 bg-gray-700 hover:bg-gray-600 text-white font-semibold px-6 py-3 rounded-full transition duration-300 shadow-lg"
           >
             <FaPhone /> Call Me
@@ -59,7 +59,7 @@ const Contact = () => {
           <div className="flex justify-center gap-6 mt-4 text-gray-300">
             <motion.a
               whileHover={{ scale: 1.2, color: "#4f46e5" }}
-              href="https://github.com/yourusername"
+              href="https://github.com/Sherley2003"
               target="_blank"
               rel="noreferrer"
             >
@@ -67,7 +67,7 @@ const Contact = () => {
             </motion.a>
             <motion.a
               whileHover={{ scale: 1.2, color: "#0a66c2" }}
-              href="https://linkedin.com/in/yourusername"
+              href="https://www.linkedin.com/in/sherley-r-s-909929314"
               target="_blank"
               rel="noreferrer"
             >

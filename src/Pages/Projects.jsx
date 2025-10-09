@@ -5,17 +5,17 @@ const projects = [
   {
     title: "Portfolio Website",
     desc: "A personal portfolio built with React and Tailwind showcasing my skills and projects.",
-    img: "https://via.placeholder.com/400x250",
+    img: "https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=800&q=80",
   },
   {
     title: "Employee Management App",
     desc: "A CRUD web app built with React, Axios, and Tailwind CSS.",
-    img: "https://via.placeholder.com/400x250",
+    img: "https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=800&q=80",
   },
   {
     title: "E-commerce Store",
     desc: "Mock e-commerce website with cart and product filtering.",
-    img: "https://via.placeholder.com/400x250",
+    img: "https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=800&q=80",
   },
 ];
 
