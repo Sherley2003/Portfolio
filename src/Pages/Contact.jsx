@@ -63,6 +63,7 @@ const Contact = () => {
               target="_blank"
               rel="noreferrer"
             >
+              {/* github */}
               <FaGithub className="text-2xl" />
             </motion.a>
             <motion.a
